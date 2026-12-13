@@ -89,6 +89,7 @@ Topic: Forensics
 
 ## Part B: possible future technology
 Fingerprint scanner
-- a digital device used to examine fingerprints from crime scenes and can be compared to previous fingerprints found at crime scenes 
-<g width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/248920fd-7bd6-4940-a7c0-c7c73dcd8bb2" />
-
+- a digital device used to examine fingerprints from crime scenes and can be compared to previous fingerprints found at crime scenes
+- 
+<img src="https://washingtondc.jhu.edu/news/ai-in-forensics/<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/efa13ad6-934d-4f37-9570-890d99375803" />
+" alt="Description of the image" width="500">
