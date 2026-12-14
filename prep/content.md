@@ -88,8 +88,10 @@ Topic: Forensics
 * records interviews, statements, and other audio information that may be relevant to an investigation
 
 ## Part B: possible future technology
-Fingerprint scanner
-- a digital device used to examine fingerprints from crime scenes and can be compared to previous fingerprints found at crime scenes
-- 
+1. Advanced Fingerprint scanner
+   * A digital device that can identify fingerprints more quickly and compare them with fingerprints stored in large databases
+2. Ai crime scene Analyzer
+   * artificial intelligence that could examine crime scene evidence and help investigators recognize important details
+   
 <img src="https://washingtondc.jhu.edu/news/ai-in-forensics/<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/efa13ad6-934d-4f37-9570-890d99375803" />
 " alt="Description of the image" width="500">
