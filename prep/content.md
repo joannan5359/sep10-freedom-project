@@ -92,6 +92,38 @@ Topic: Forensics
    * A digital device that can identify fingerprints more quickly and compare them with fingerprints stored in large databases
 2. Ai crime scene Analyzer
    * artificial intelligence that could examine crime scene evidence and help investigators recognize important details
-   
+3. Portable DNA Analyzer
+   * A small device that could analyze DNA samples at a crime scene instead of sending them to a laboratory
+4. 3D crime scene reconstruction
+   * Advanced technology that could create an entire crime scene in 3D so investigators can examine it from different angles
+5. Smart evidence scanner
+   * a device that could scan different types of evidence and automatically identify what needs further examination
+6. Advanced facial recognition system
+   * software that could help identify individuals by comparing facial features with avaliable photographs
+7. Ai handwriting Analyzer
+   * software that could compare handwriting samples and identify similarotoes and difference between documents
+8. Instant Blood Analysis Device
+   * A device that could quickly examine blood samples and provide useful information to forensic scientists.
+9. Advanced Digital Evidence Detector
+    *Technology that could help investigators locate hidden digital evidence on electronic devices.
+
+10. Automated Evidence Sorting Robot
+    * A robot that could help forensic laboratories organize and sort collected evidence.
+
+11. Smart Forensic Microscope
+    * A microscope that could use artificial intelligence to identify and compare tiny pieces of evidence.
+
+12. Virtual Reality Crime Scene Simulator
+    * A virtual reality system that could allow investigators to revisit a digital version of a crime scene.
+
+13. Advanced Voice Recognition
+    * Software Software that could compare voice recordings and identify similarities between different audio samples.
+
+14. AI Evidence Comparison System
+    * A computer program that could compare different types of evidence and help investigators find possible connections.
+
+15. Portable Forensic X-Ray Scanner
+    * A small scanning device that could allow investigators to examine certain objects without damaging them.
+
 <img src="https://washingtondc.jhu.edu/news/ai-in-forensics/<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/efa13ad6-934d-4f37-9570-890d99375803" />
 " alt="Description of the image" width="500">
