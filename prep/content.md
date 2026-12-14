@@ -125,5 +125,7 @@ Topic: Forensics
 15. Portable Forensic X-Ray Scanner
     * A small scanning device that could allow investigators to examine certain objects without damaging them.
 
-<img src="https://washingtondc.jhu.edu/news/ai-in-forensics/<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/efa13ad6-934d-4f37-9570-890d99375803" />
-" alt="Description of the image" width="500">
+### Fingerprint Scanner
+![Fingerprint Scanner](https://www.rochester.edu/newscenter/jennifer-mnookin-can-we-trust-forensic-evidence-368622/)
+### Facial features scanner
+![Facial features scanner](https://www.alliant.edu/blog/the-different-types-of-forensic-science)
