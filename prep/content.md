@@ -126,6 +126,6 @@ Topic: Forensics
     * A small scanning device that could allow investigators to examine certain objects without damaging them.
 
 ### Fingerprint Scanner
-![Fingerprint Scanner](https://www.rochester.edu/newscenter/jennifer-mnookin-can-we-trust-forensic-evidence-368622/)
+![Fingerprint Scanner](<img width="1000" height="600" alt="fea-forensic-evidence-fingerprint" src="https://github.com/user-attachments/assets/c71019ff-0f6e-41a0-9de0-43f82c01279d" />)
 ### Facial features scanner
-![Facial features scanner](https://www.alliant.edu/blog/the-different-types-of-forensic-science)
+![Facial features scanner](<img width="2190" height="1369" alt="iStock-2131702232" src="https://github.com/user-attachments/assets/5465a7a6-d74f-4a86-af2c-6b3eb15a96d5" />)
